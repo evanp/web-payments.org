@@ -1,3 +1,0 @@
-RewriteEngine On 
-RewriteRule ^(.*)$ http://wicg.github.io/web-payments-browser-api/ [R=301,L]
-
